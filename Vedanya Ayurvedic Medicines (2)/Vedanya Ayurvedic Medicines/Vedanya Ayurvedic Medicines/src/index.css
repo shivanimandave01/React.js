@@ -1,0 +1,564 @@
+.navbar{
+  min-height: 80px;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.nav-inner{
+  align-items: center;
+}
+.logo-wrap{
+  background-color: white;
+  border-radius: 12px;
+  padding: 4px 10px;
+  margin: 0;
+}
+.logo{
+  height: 48px;
+  width: auto;
+  display: block;
+}
+.navbar .nav-link{
+  color: rgba(255, 255, 255, 0.75);
+  margin: 0 10px;
+  padding: 10px;
+  transition: color 0.2s ease;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active{
+  color: #ffffff;
+  font-weight: 600;
+}
+.navbar-toggler{
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.navbar-toggler:focus{
+  box-shadow: none;
+}
+@media (max-width: 991px) {
+  .navbar-collapse{
+    background-color: #212529;
+    padding: 10px 0;
+  }
+  .navbar .nav-link{
+    padding: 10px 20px;
+    margin: 0;
+  }
+}
+
+.hero {
+    margin-top:7vh;
+    min-height: 85vh;
+    object-fit: cover;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    
+    transition: background-image 0.5s linear;
+}
+
+.hero-content{
+  align-content: center;
+  animation: upwardText 5s;
+}
+@keyframes upwardText {
+  from{
+    transform: translateY(100%);
+  }
+  to{
+    transform: translateY(0%);
+  }
+
+}
+.hero-content h1{
+  color:rgb(241, 217, 8);
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: bold;
+  font-size: 4rem;
+}
+.hero-content p{
+  color: white;
+  font-size:x-large;
+}
+.runningLine{
+  background-color: #ece00c;
+}
+.runningLine {
+    width: 100%;
+    height: 50px;
+
+    overflow: hidden;
+    white-space: nowrap;
+
+    background-color: #dae10e;
+    color: white;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* Moving text */
+.runningText {
+    display: inline-block;
+    padding-left: 100%;
+
+    animation: runningText 15s linear infinite;
+}
+
+
+@keyframes runningText {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+
+}
+.Text  h1{
+  font-weight: bolder;
+  color: black;
+}
+.Text h3{
+  font-weight: bold;
+}
+.Image{
+    width: 100%;
+    text-align: center;
+}
+.Image img{
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  animation: Image 2s linear backwards;
+}
+@keyframes Image {
+      from{
+        transform: translateX(30%);
+      }
+      to{
+        transform: translateX(0);
+      }
+}
+.Homebody
+{
+  margin-top: 2%;
+  width: 100%;
+}
+.Text{
+  animation: runningDiv 2s linear reverse;
+}
+@media (min-width: 768px) {
+  .Image{
+      width: 50%;
+  }
+  .Image img{
+    width: 80%;
+  }
+  .Text{
+    width: 40%;
+  }
+}
+@keyframes runningDiv {
+  from {
+        transform: translateX(30%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+.Brands{
+  margin-top: 10%;
+  text-align: center;
+}
+.Brandcards{
+  display: inline-block;
+  margin-top: 2%;
+  text-align: center;
+  justify-self: center;
+  margin-left: 10%;
+}
+.Brandcards .card{
+  background-color: rgba(255, 255, 240, 0.909);
+  padding: 3%;
+  border-radius: 10px;
+  margin-left: 5%;
+  justify-content: center;
+}
+.Brandcards .card:hover{
+  background-color: #dae10ea9;
+  animation: cardupward 1s  linear;
+}
+@keyframes cardupward {
+    from{
+      transform: translateY(20%);
+    }
+    to{
+      transform: translateY(0);
+    }
+}
+.cardbox p:hover{
+      font-weight: bold;
+      color: green;
+}
+.inspirebox{
+  display: inline-block;
+  
+}
+.inspirebox .card{
+  background-color: white;
+  border-radius: 10px;
+  height: 10rem;
+  width: 16rem;
+  padding: 1%;
+  justify-content: space-evenly;
+  margin-left: 20px;
+}
+.Inspire{
+  margin-top: 4%;
+  text-align: center;
+  background-color: antiquewhite;
+  padding: 2px;
+}
+.Textinspire{
+  font-size: larger;
+  margin-top: 2%;
+  text-align: center;
+  padding-left: 20%;
+  padding-right: 20%;
+}
+ 
+.footerText{
+  text-align: center;
+  background-color: #ecbb0ce9;
+  border-radius: 20px;
+  
+  padding: 30px 5%;
+  color: black;
+  width: 99vw;
+}
+.footerText h1{
+  color: black;
+  font-size: clamp(1.4rem, 4vw, 2.5rem);
+  line-height: 1.3;
+}
+.footerText i{
+  color: black;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
+.headfooter{
+  color: black;
+}
+.contacts{
+  background-color: black;
+  color: white;
+}
+.footerContact{
+  background-color: black;
+  color:white;
+  padding: 5% 5%;
+}
+.footerContact h5,
+.footerContact p,
+.footerContact .footer-links a{
+  color: white;
+}
+.footerContact .footer-links a{
+  text-decoration: none;
+}
+.footerContact .footer-links a:hover{
+  color: #e1be0ee4;
+}
+.footerContact .fw-bold{
+  color: #e1be0ee4;
+}
+.footer{
+  width: 100%;
+}
+@media (max-width: 767px) {
+  .footerText{
+    margin: 0 2%;
+    padding: 20px 4%;
+    border-radius: 12px;
+  }
+  .footerContact{
+    padding: 8% 6%;
+  }
+  .footerContact .footer-links{
+    margin-bottom: 1.5rem;
+  }
+}
+.AboutMainBody {
+    width: 100%;
+    height: 360px;
+
+    background: radial-gradient(
+        circle at center,
+        rgba(121, 103, 21, 0.982) 0%,
+        rgba(35, 37, 10, 0.918) 25%,
+        #151515 55%,
+        #111111 100%
+    );
+
+    text-align: center;
+    padding-top: 70px;
+
+    color: white;
+}
+.AboutMainBody h1{
+  color: #e1ba0ef1;
+  font-size: 350%;
+}
+.AboutMainBody p{
+  margin-top: 1%;
+  color: white;
+  font-size: larger;
+}
+.AboutAyurved{
+  text-align: center;
+  margin-top: 2%;
+  padding-left: 2%;
+  padding-right: 2%;
+}
+.commitments{
+  text-align: center;
+}
+.commit{
+  text-align: center;
+}
+.commitments h4{
+  color: green;
+  font-weight: bold;
+}
+.commitments{
+  display: flex;
+  margin-top: 2%;
+}
+.commitments .card{
+  padding:5%;
+  border-radius: 15px;
+  width: 80%;
+  margin: 2%;
+  justify-content: space-evenly;
+}
+.cards{
+  display: flex;
+}
+.cards .card{
+  padding: 1%;
+  margin: 5%;
+  justify-content: space-evenly;
+  width: 40%;
+}
+.cards .card h3{
+  color: green;
+  font-weight: 600;
+}
+.Infomainbody{
+  background-color: green;
+  margin-top: 4%;
+  text-align: center;
+  padding: 5%;
+}
+.Name
+{
+  padding: 1%;
+}
+.Infomainbody .card{
+  border: #dae10e solid 1px;
+  background-color: rgb(41, 106, 41);
+  animation: updown 3s  infinite;
+  padding: 3%;
+  height: auto;
+}
+@keyframes updown { 
+  0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+.Infomainbody  h2,.Infomainbody .card h4{
+  color: #f2a60dfe;
+}
+.Infomainbody h6,.Infomainbody p{
+  color: white;
+}
+.TypesHoney
+{
+  margin-top: 4%;
+  text-align: center;
+}
+.TypesHoney .Head h1{
+  font-weight: bolder;
+  font-size: 45px;
+}
+.cardtypes .card{
+  height: 100%;
+  min-height: 12rem;
+  justify-content: center;
+  border-radius: 10%;
+
+}
+.cardtypes{
+  margin-left: px;
+}
+.BenefitsSection {
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #ffe9b3, #ffd98a);
+}
+.BenefitsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+.flip-card {
+  background-color: transparent;
+  width: 220px;
+  height: 220px;
+  perspective: 1000px;
+}
+
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.flip-card-front {
+  background: linear-gradient(160deg, #f5a94e, #e8842a);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.flip-card-front h4 {
+  margin: 0;
+}
+
+.flip-card-back {
+  background: white;
+  color: #333;
+  text-align: left;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  flex-direction: column;
+  justify-content: center;
+  
+  transform: rotateY(180deg);
+}
+
+.flip-card-back p {
+  margin: 6px 0;
+}
+
+.flip-card-back b {
+  color: #e8842a;
+}
+.Benefits
+{
+  margin-top: 3%;
+  margin-bottom: 1%;
+  
+}
+.Benefits .card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  height: 7rem;
+  justify-content: center;
+  border-radius: 1rem;
+  background: linear-gradient(130deg,rgba(195, 255, 0, 0.621),rgba(6, 243, 215, 0.833));
+  color: white; 
+  border: none;
+
+}
+.Whychoose{
+  margin-top: 3%;
+}
+.BenefitsSection{
+  margin-top: 2%;
+}
+.Benefits span{
+  font-size:xx-large;
+}
+.Benefits h5{
+  color: white;
+}
+.productbody{
+  text-align: center;
+  margin-top: 5%;
+  margin-left: 5.5%;
+}
+.card-img-top{
+  width: 100%;
+    height: 370px;
+    object-fit: cover;
+    display: block;
+}
+.line{
+  margin-top: 2%;
+  background: linear-gradient(120deg,orange,yellow);
+  width: 12%;
+  height: 5px;
+  border-radius: 15%;
+  justify-self: center;
+}
+
+.productgrid{
+  display:grid;
+}
+
+.productInfo button{
+  color:white;
+  background: linear-gradient(120deg,green,rgb(32, 182, 32),rgb(16, 206, 16));
+  width: 50%;
+}
+.Contacts{
+  justify-content: center;
+  text-align: center;
+  margin-top: 5%;
+}
+.HoneyInfo{
+  text-align: center;
+}
